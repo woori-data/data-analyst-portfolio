@@ -1,16 +1,27 @@
 # 📊 Woori's Data Analyst Portfolio
-Welcome! I’m Woori, aspiring data analyst, focused on **Power BI dashboards, SQL analysis, and business insights**.  
+Aspiring **Data Analyst** with a passion for turning raw data into clear, actionable business insights.  
+Currently focused on **SQL**, **Power BI**, and **data storytelling** — building projects that showcase real-world analysis skills.
 
-## 🔹 Projects
+## 🚀 Current Highlights
+- ✅ Completed HackerRank SQL (Basic & Intermediate) certificates  
+- 📊 Building a **Retail KPI Dashboard** in Power BI  
+- 🔍 Exploring **customer retention & churn analysis** with SQL cohort queries  
 
-### 1. Retail KPI Dashboard (Power BI)
-- Visualizes sales by category/region
-- Highlights margin leaks + top 10 products
-- [View project files]
-  (Retail_KPI_Dashboard/)
+## 🛠️ Tech Stack
+- **Data Viz:** Power BI  
+- **Querying:** SQL (Postgres, BigQuery style)  
+- **Data Wrangling:** Excel, Python (pandas, matplotlib)  
+- **Other:** GitHub, Kaggle  
 
-### 2. SQL Cohort Analysis
-- Tracks customer retention by month
-- SQL queries + visualizations
-- [View project files](
-  (SQL_Cohort_Analysis/)
+## 📂 Projects
+- [Retail KPI Dashboard](./Retail_KPI_Dashboard/) – Sales & Margin analysis with DAX  
+- [SQL Cohort Analysis](./SQL_Cohort_Analysis/) – Customer retention & churn insights  
+
+## 🎯 Next Steps
+- Publishing more dashboards with open datasets  
+- Sitting **Microsoft Power BI (PL-300)** exam (target: 1 month)  
+- Applying for **remote junior analyst roles**  
+
+## 📫 Connect
+- **LinkedIn:** [Your Profile](https://linkedin.com/in/woori-kim-113cnd)  
+- **GitHub:** You’re here! ⭐ this repo to follow my journey.
